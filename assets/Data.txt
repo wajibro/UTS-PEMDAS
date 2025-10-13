@@ -1,0 +1,9 @@
+Nama_Mahasiswa: Andi Subandi, Cecep Surecep, Budi Pekerti, Otong Surotong, Herman Heri Hermawan
+Prodi: S1 - Sains Data
+Alamat: Gedung E2 Kampus 1 Unesa
+Mata_Kuliah: Pemrograman Dasar, Matematika Diskrit, Matematika Dasar, Arsitektur Komputer dan Sistem Informasi, Aljabar Matriks
+Andi Subandi: 25031554001
+Cecep Surecep: 25031554002
+Budi Pekerti: 25031554003
+Otong Surotong: 25031554004
+Herman Heri Hermawan: 25031554005
