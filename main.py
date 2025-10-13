@@ -39,7 +39,7 @@ def dataRender():
 
         return data
     except:
-        print('File tidak ditemukan :(')
+        print('Maaf data tidak ada')
 
 def crawlData(search, data):
     if search in data['Nama']:
@@ -51,18 +51,15 @@ def crawlData(search, data):
         for dicti in data['Mata Kuliah']:
             print('\t' + dicti)
     else:
-        print('Maaf data tidak ditemukan :(')
+        print('Maaf data tidak ada')
 
 data = dataRender()
 
-if data is None:
-    print("Tidak dapat melanjutkan karena data tidak loaded.")
-else:
-    while True:
-        nama_input = input('Masukkan nama mahasiswa: ').strip()
-   
-        if not nama_input:
-            print('Nama tidak boleh kosong!')
-            continue
+while True:
+    nama_input = input('Masukkan nama mahasiswa: ').strip()
 
-        crawlData(nama_input, data)
+    if not nama_input:
+        print('Nama tidak boleh kosong!')
+        continue
+
+    crawlData(nama_input, data)
